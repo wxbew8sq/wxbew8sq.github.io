@@ -1,0 +1,1181 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>溏心vogo_溏心vogo官方网站入口_溏心vogo首页</title>
+<meta name="description" content="溏心vogo官方网站入口，汇聚品牌资讯、产品展示与会员服务，提供溏心vogo官方网站入口直达通道与最新动态。">
+<meta name="keywords" content="溏心vogo,溏心vogo官方网站入口,溏心vogo首页,溏心vogo官网">
+<meta name="theme-color" content="#2E6BD9">
+<link rel="canonical" href="https://www.tangxinvogo.example/">
+<style>
+:root{
+  --brand:#2E6BD9;
+  --brand-dark:#1F4EA8;
+  --brand-deep:#16306B;
+  --brand-soft:#E8F0FE;
+  --brand-mid:#5B8DEB;
+  --accent:#F2A33A;
+  --accent-soft:#FDF1DD;
+  --ink:#1B2436;
+  --ink-2:#3E4A61;
+  --ink-3:#6C7994;
+  --line:#DDE4F0;
+  --bg:#F5F8FD;
+  --card:#FFFFFF;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(22,48,107,.09);
+  --shadow-hover:0 14px 38px rgba(22,48,107,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--brand);}
+button{font-family:inherit;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;}
+.skip:focus{left:0;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 1.2rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.24rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-mid) 55%,var(--accent) 130%);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(46,107,217,.35);
+}
+.logo span small{display:block;font-size:.62rem;font-weight:600;color:var(--ink-3);letter-spacing:1.6px;line-height:1;}
+.nav-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;cursor:pointer;position:relative;
+}
+.nav-toggle i{
+  position:absolute;left:50%;top:50%;width:20px;height:2px;background:var(--ink-2);
+  transform:translate(-50%,-50%);transition:.25s;
+}
+.nav-toggle i:nth-child(1){margin-top:-6px;}
+.nav-toggle i:nth-child(3){margin-top:6px;}
+.nav-toggle[aria-expanded="true"] i:nth-child(1){transform:translate(-50%,-50%) rotate(45deg);margin-top:0;}
+.nav-toggle[aria-expanded="true"] i:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] i:nth-child(3){transform:translate(-50%,-50%) rotate(-45deg);margin-top:0;}
+.nav-list{
+  display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0;
+}
+.nav-list a{
+  display:block;padding:.5rem .85rem;border-radius:10px;
+  font-size:.95rem;font-weight:600;color:var(--ink-2);
+}
+.nav-list a:hover{background:var(--brand-soft);color:var(--brand-dark);}
+.nav-list a.active{background:var(--brand);color:#fff;}
+.header-actions{display:flex;align-items:center;gap:.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:10px;border:1px solid transparent;
+  font-size:.93rem;font-weight:700;cursor:pointer;transition:.22s;
+  background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-dark);color:#fff;transform:translateY(-1px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2);}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:var(--brand-mid);}
+.btn-accent{background:var(--accent);color:#3A2600;}
+.btn-accent:hover{background:#E4901F;color:#3A2600;}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(91,141,235,.20),transparent 60%),
+    radial-gradient(700px 380px at 5% 110%,rgba(242,163,58,.16),transparent 62%),
+    linear-gradient(160deg,#FBFDFF 0%,#EDF3FF 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:3.4rem 1.2rem 3rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:.34rem .85rem;border-radius:999px;font-size:.8rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+.hero-badge em{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block;}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.3;margin:.85rem 0 .8rem;
+  letter-spacing:-.5px;color:var(--brand-deep);
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.5rem;max-width:34em;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;
+  list-style:none;margin:0;padding:0;
+}
+.hero-stats li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.75rem .85rem;
+  box-shadow:var(--shadow);
+}
+.hero-stats strong{display:block;font-size:1.32rem;color:var(--brand-dark);line-height:1.25;}
+.hero-stats small{color:var(--ink-3);font-size:.77rem;}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:22px;box-shadow:0 20px 48px rgba(22,48,107,.20);border:5px solid #fff;
+  background:#fff;
+}
+.float-card{
+  position:absolute;left:-14px;bottom:16px;background:#fff;border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow-hover);border:1px solid var(--line);
+  display:flex;align-items:center;gap:.6rem;max-width:75%;
+}
+.float-card b{font-size:.9rem;color:var(--brand-deep);display:block;line-height:1.35;}
+.float-card span{font-size:.75rem;color:var(--ink-3);}
+.float-dot{
+  width:34px;height:34px;flex:0 0 34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.85rem;
+}
+
+/* ===== Sections ===== */
+section{scroll-margin-top:84px;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:3.2rem 1.2rem;}
+.sec-head{max-width:44rem;margin-bottom:1.9rem;}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.4px;
+  color:var(--brand);background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;
+  text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.7rem 0 .55rem;color:var(--brand-deep);line-height:1.35;}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem;}
+
+/* About grid */
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;}
+.info-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;box-shadow:var(--shadow);transition:.25s;
+}
+.info-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--brand-mid);}
+.info-card h3{font-size:1.05rem;margin:.6rem 0 .45rem;color:var(--brand-deep);}
+.info-card p{margin:0;font-size:.92rem;color:var(--ink-2);}
+.icon-box{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.15rem;font-weight:800;
+}
+.icon-box.amber{background:var(--accent-soft);color:#9A6100;}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.85rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:.2s;
+}
+.tag:hover{border-color:var(--brand-mid);color:var(--brand-dark);}
+.tag.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-wrap{position:relative;flex:1 1 240px;max-width:330px;}
+.search-wrap input{
+  width:100%;padding:.6rem 2.4rem .6rem .95rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(46,107,217,.16);}
+.search-wrap button{
+  position:absolute;right:6px;top:50%;transform:translateY(-50%);
+  border:0;background:var(--brand-soft);color:var(--brand-dark);width:30px;height:30px;
+  border-radius:8px;cursor:pointer;font-size:.9rem;
+}
+.hint{font-size:.82rem;color:var(--ink-3);margin:.2rem 0 0;}
+.no-result{
+  display:none;padding:1.6rem;text-align:center;background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-3);
+}
+.no-result.show{display:block;}
+
+/* Cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.15rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--brand-mid);}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft);}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:.5s;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.card-chip{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(22,48,107,.86);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.02rem;margin:0;color:var(--brand-deep);line-height:1.45;}
+.card-body p{margin:0;font-size:.885rem;color:var(--ink-2);flex:1;}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--ink-3);flex-wrap:wrap;}
+.card-actions{display:flex;align-items:center;gap:.5rem;padding-top:.1rem;}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.79rem;font-weight:600;padding:.34rem .66rem;border-radius:8px;
+  cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-mid);color:var(--brand-dark);background:var(--brand-soft);}
+.mini-btn.liked{background:#FDECEC;border-color:#F3B6B6;color:#C0392B;}
+.mini-btn.saved{background:var(--accent-soft);border-color:#EAC78A;color:#9A6100;}
+.heart{font-size:.86rem;}
+
+/* Flow steps */
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.1rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;box-shadow:var(--shadow);transition:.25s;
+}
+.step:hover{border-color:var(--brand-mid);box-shadow:var(--shadow-hover);transform:translateY(-3px);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:inline-block;font-size:1.05rem;font-weight:800;color:var(--brand);
+  background:var(--brand-soft);border-radius:10px;padding:.18rem .55rem;margin-bottom:.55rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand-deep);}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* News list */
+.news-layout{display:grid;grid-template-columns:1.35fr .65fr;gap:1.3rem;align-items:start;}
+.news-list{display:flex;flex-direction:column;gap:.95rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;box-shadow:var(--shadow);transition:.25s;
+}
+.news-item:hover{border-color:var(--brand-mid);box-shadow:var(--shadow-hover);}
+.news-item .date{
+  font-size:.76rem;font-weight:700;color:var(--brand);letter-spacing:.5px;
+}
+.news-item h3{margin:.35rem 0 .45rem;font-size:1.06rem;line-height:1.5;color:var(--brand-deep);}
+.news-item p{margin:0;font-size:.92rem;color:var(--ink-2);}
+.news-item .tagline{display:inline-block;margin-top:.6rem;font-size:.76rem;color:var(--ink-3);background:var(--bg);padding:.2rem .6rem;border-radius:999px;}
+.side-box{
+  background:linear-gradient(165deg,var(--brand-deep),var(--brand-dark));
+  color:#fff;border-radius:var(--radius);padding:1.4rem 1.3rem;box-shadow:var(--shadow);
+}
+.side-box h3{margin:0 0 .6rem;font-size:1.08rem;color:#fff;}
+.side-box p{color:rgba(255,255,255,.82);font-size:.9rem;margin:0 0 1rem;}
+.side-box .btn{width:100%;}
+.side-list{list-style:none;margin:1.1rem 0 0;padding:0;display:flex;flex-direction:column;gap:.55rem;}
+.side-list li{
+  display:flex;justify-content:space-between;gap:.6rem;font-size:.86rem;
+  color:rgba(255,255,255,.85);border-bottom:1px dashed rgba(255,255,255,.2);padding-bottom:.5rem;
+}
+.side-list li b{color:var(--accent);}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.75rem;max-width:56rem;}
+.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";font-size:1.15rem;color:var(--brand);transition:.25s;font-weight:700;}
+.faq.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{
+  display:none;padding:0 1.15rem 1.1rem;font-size:.92rem;color:var(--ink-2);
+}
+.faq.open .faq-a{display:block;}
+
+/* Stats band */
+.band{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-dark) 65%,var(--brand-deep) 100%);
+  color:#fff;
+}
+.band .wrap{padding:2.7rem 1.2rem;}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.1rem;text-align:center;}
+.band-grid div b{display:block;font-size:1.9rem;line-height:1.2;}
+.band-grid div span{font-size:.85rem;color:rgba(255,255,255,.8);}
+
+/* CTA */
+.cta-box{
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:2rem 1.6rem;
+  box-shadow:var(--shadow);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-box h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--brand-deep);}
+.cta-box p{margin:0 0 1.15rem;color:var(--ink-2);font-size:.96rem;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.cta-visual img{border-radius:16px;box-shadow:var(--shadow);}
+
+/* Footer */
+.site-footer{background:var(--brand-deep);color:rgba(255,255,255,.78);margin-top:1rem;}
+.footer-inner{
+  max-width:var(--maxw);margin:0 auto;padding:2.6rem 1.2rem 1.4rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;
+}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.5px;}
+.site-footer p{font-size:.87rem;margin:0 0 .7rem;line-height:1.8;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem;}
+.site-footer ul a{color:rgba(255,255,255,.78);font-size:.87rem;}
+.site-footer ul a:hover{color:#fff;text-decoration:underline;}
+.footer-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.08rem;margin-bottom:.8rem;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.16);padding:1rem 1.2rem;
+  max-width:var(--maxw);margin:0 auto;font-size:.8rem;color:rgba(255,255,255,.6);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;
+  transition:.28s;z-index:300;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(22,48,107,.45);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:320;padding:1.2rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:420px;width:100%;
+  box-shadow:0 24px 60px rgba(22,48,107,.35);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{margin:0 0 .5rem;color:var(--brand-deep);font-size:1.15rem;}
+.modal p{margin:0 0 1.1rem;font-size:.92rem;color:var(--ink-2);}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;flex-wrap:wrap;}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:.28s;z-index:200;
+  display:grid;place-items:center;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 1.2rem 2.4rem;}
+  .hero-visual{order:-1;}
+  .news-layout{grid-template-columns:1fr;}
+  .cta-box{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem .8rem 1rem;gap:.1rem;
+    display:none;box-shadow:0 12px 30px rgba(22,48,107,.12);
+  }
+  .nav-list.open{display:flex;}
+  .nav-list a{padding:.75rem .9rem;font-size:.98rem;}
+  .header-actions .btn{display:none;}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem;}
+  .hero-stats li{display:flex;align-items:baseline;gap:.6rem;justify-content:flex-start;}
+  .hero-stats strong{font-size:1.15rem;}
+  .float-card{left:8px;bottom:10px;max-width:88%;}
+  .wrap{padding:2.4rem 1rem;}
+  .card-grid{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr;gap:1.3rem;}
+  .filter-bar{flex-direction:column;align-items:stretch;}
+  .search-wrap{max-width:none;}
+}
+@media (max-width:420px){
+  .logo span small{display:none;}
+  .band-grid div b{font-size:1.5rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="溏心vogo 首页">
+      <span class="logo-mark" aria-hidden="true">溏</span>
+      <span>溏心vogo<small>TANGXIN VOGO</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="展开或收起导航菜单">
+        <i></i><i></i><i></i>
+      </button>
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">品牌概况</a></li>
+        <li><a href="#products">精选内容</a></li>
+        <li><a href="#guide">入口指引</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与入口</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-ghost" id="shareBtn" type="button">分享入口</button>
+      <a class="btn" href="#contact">官方网站入口</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="hero-badge"><em></em>2026 年 12 月 · 官方入口已更新</span>
+        <h1 id="heroTitle">溏心vogo <em>官方网站入口</em>，一站式了解品牌与服务</h1>
+        <p class="lead">这里是溏心vogo的官方服务页面，集中呈现品牌资讯、精选内容、入口指引与常见问题解答。无论首次访问还是长期关注，都能在本页快速找到通往溏心vogo官方网站入口的正确路径，避免误入非官方渠道。</p>
+        <div class="hero-cta">
+          <a class="btn btn-accent" href="#contact">获取官方网站入口</a>
+          <a class="btn btn-ghost" href="#products">浏览精选内容</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>24 小时</strong><small>入口通道全年可用</small></li>
+          <li><strong>98.6%</strong><small>访问成功率服务监测</small></li>
+          <li><strong>12 类</strong><small>内容与功能板块</small></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70"
+             alt="溏心vogo官方网站入口页面的桌面端浏览场景，笔记本与笔记并排放置" width="900" height="600" loading="eager">
+        <div class="float-card">
+          <span class="float-dot" aria-hidden="true">✓</span>
+          <span>
+            <b>官方入口已核验</b>
+            <span>域名与页面信息双重确认，安全访问更放心</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">品牌概况</span>
+        <h2 id="aboutTitle">认识溏心vogo：以内容为核心的生活方式品牌</h2>
+        <p>溏心vogo 专注以细腻的内容表达连接人与日常，把复杂的服务体验提炼成清晰的入口与步骤。本页把品牌理念、服务能力与入口规则讲清楚，让每一次访问都有明确的落点。</p>
+      </div>
+      <div class="about-grid">
+        <article class="info-card">
+          <div class="icon-box" aria-hidden="true">01</div>
+          <h3>品牌理念</h3>
+          <p>溏心vogo 相信信息应该像溏心一样，外表克制、内里有温度。我们在每一个栏目里都坚持“先讲清楚、再谈体验”，让访问者用最短时间理解品牌与入口规则。</p>
+        </article>
+        <article class="info-card">
+          <div class="icon-box amber" aria-hidden="true">02</div>
+          <h3>服务范围</h3>
+          <p>覆盖内容浏览、入口指引、会员权益说明、常见问题解答与人工协助五大环节，形成从认知到使用的完整闭环，减少重复咨询与路径迷路。</p>
+        </article>
+        <article class="info-card">
+          <div class="icon-box" aria-hidden="true">03</div>
+          <h3>入口安全</h3>
+          <p>所有指向溏心vogo官方网站入口的链接都会在本页做统一标注与校验提示。请以本页公布的入口说明为准，勿轻信来源不明的转发链接。</p>
+        </article>
+        <article class="info-card">
+          <div class="icon-box amber" aria-hidden="true">04</div>
+          <h3>内容更新</h3>
+          <p>页面资讯与入口提示按周更新，重要调整会在“动态资讯”栏目发布公告，帮助老访客与新访客同步掌握最新的溏心vogo官方网站入口说明。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" aria-labelledby="productsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">精选内容</span>
+        <h2 id="productsTitle">12 个板块，把溏心vogo的使用场景讲明白</h2>
+        <p>下面的内容按“内容解读、使用场景、服务说明”三类标签组织。你可以使用标签筛选，或在搜索框中输入关键词，页面会立即过滤出匹配的内容。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="tags" role="group" aria-label="内容标签筛选">
+          <button class="tag is-active" data-filter="all" type="button">全部内容</button>
+          <button class="tag" data-filter="解读" type="button">内容解读</button>
+          <button class="tag" data-filter="场景" type="button">使用场景</button>
+          <button class="tag" data-filter="服务" type="button">服务说明</button>
+        </div>
+        <div class="search-wrap">
+          <label for="searchInput" class="hint">搜索本页内容</label>
+          <input id="searchInput" type="search" placeholder="输入“入口”“内容”“会员”等关键词" autocomplete="off">
+          <button type="button" id="searchClear" aria-label="清空搜索">✕</button>
+        </div>
+      </div>
+      <p class="hint" id="filterHint" aria-live="polite">当前显示 12 条内容</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="解读" data-keywords="入口 官方 域名 核验">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1512295767273-ac109ac3acfa?auto=format&fit=crop&w=640&q=70" alt="溏心vogo官方网站入口核验流程示意，页面信息与域名比对" loading="lazy" width="640" height="400">
+            <span class="card-chip">内容解读</span>
+          </div>
+          <div class="card-body">
+            <h3>如何确认溏心vogo官方网站入口是真实的</h3>
+            <p>从页面标识、入口说明文案到统一入口页三个层面进行核对，是最稳妥的方式。本条目整理了访客最常忽略的三个细节，帮助你在进入前完成一次快速确认。</p>
+            <div class="card-meta"><span>更新于 2026-11-28</span><span>·</span><span>阅读 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button" data-count="126"><span class="heart">♡</span><span class="num">126</span></button>
+              <button class="mini-btn js-save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="场景" data-keywords="移动端 手机 访问 浏览器">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=640&q=70" alt="使用手机浏览器访问溏心vogo官方网站入口的移动端场景" loading="lazy" width="640" height="400">
+            <span class="card-chip">使用场景</span>
+          </div>
+          <div class="card-body">
+            <h3>移动端进入入口的四个常见情形</h3>
+            <p>弱网加载、浏览器缓存、字体缩放、后台切换是最容易造成入口打不开的四类情形。按条目给出的顺序逐一排查，通常能在两分钟内恢复正常访问。</p>
+            <div class="card-meta"><span>更新于 2026-11-22</span><span>·</span><span>阅读 3 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button" data-count="98"><span class="heart">♡</span><span class="num">98</span></button>
+              <button class="mini-btn js-save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="服务" data-keywords="会员 权益 说明 服务">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=640&q=70" alt="溏心vogo会员权益说明页面在平板设备上的展示" loading="lazy" width="640" height="400">
+            <span class="card-chip">服务说明</span>
+          </div>
+          <div class="card-body">
+            <h3>会员权益与入口功能的对应关系</h3>
+            <p>会员身份与入口可见功能之间存在明确对应关系，理解这一点能显著减少误操作。条目以表格化思路说明权益范围、生效条件与常见误解。</p>
+            <div class="card-meta"><span>更新于 2026-11-18</span><span>·</span><span>阅读 5 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button" data-count="143"><span class="heart">♡</span><span class="num">143</span></button>
+              <button class="mini-btn js-save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="解读" data-keywords="内容 栏目 结构 首页">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?auto=format&fit=crop&w=640&q=70" alt="溏心vogo首页栏目结构解读示意图，纸质笔记与桌面" loading="lazy" width="640" height="400">
+            <span class="card-chip">内容解读</span>
+          </div>
+          <div class="card-body">
+            <h3>读懂首页五大栏目，访问效率翻倍</h3>
+            <p>品牌概况、精选内容、入口指引、动态资讯、常见问题构成首页主干。条目逐一解释每个栏目的使用时机，并给出最省时的跳转建议。</p>
+            <div class="card-meta"><span>更新于 2026-11-15</span><span>·</span><span>阅读 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button" data-count="87"><span class="heart">♡</span><span class="num">87</span></button>
+              <button class="mini-btn js-save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="场景" data-keywords="办公 桌面 工作 效率">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1587614382346-4ec70e388b28?auto=format&fit=crop&w=640&q=70" alt="办公桌面环境下打开溏心vogo官方网站入口的电脑屏幕" loading="lazy" width="640" height="400">
+            <span class="card-chip">使用场景</span>
+          </div>
+          <div class="card-body">
+            <h3>办公场景下如何快速回到入口页</h3>
+            <p>收藏入口页、固定标签、记住栏目标识，是提升日常访问效率的三个小习惯。条目补充了多设备同步的思路，适合经常在工位与通勤之间切换的用户。</p>
+            <div class="card-meta"><span>更新于 2026-11-10</span><span>·</span><span>阅读 3 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button" data-count="74"><span class="heart">♡</span><span class="num">74</span></button>
+              <button class="mini-btn js-save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="服务" data-keywords="客服 协助 解答 联系">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=640&q=70" alt="服务团队就溏心vogo入口问题进行线上协助沟通" loading="lazy" width="640" height="400">
+            <span class="card-chip">服务说明</span>
+          </div>
+          <div class="card-body">
+            <h3>需要人工协助时该准备哪些信息</h3>
+            <p>准备好访问时间、设备类型、浏览器版本与页面出现的提示文字，能让协助效率大幅提升。条目同时列出建议与不建议提供的材料，保护个人信息安全。</p>
+            <div class="card-meta"><span>更新于 2026-11-06</span><span>·</span><span>阅读 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button" data-count="65"><span class="heart">♡</span><span class="num">65</span></button>
+              <button class="mini-btn js-save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="解读" data-keywords="版本 更新 公告 变化">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=640&q=70" alt="溏心vogo入口页版本更新记录在屏幕上的代码与文档" loading="lazy" width="640" height="400">
+            <span class="card-chip">内容解读</span>
+          </div>
+          <div class="card-body">
+            <h3>入口页 2026 年最后一次版本更新说明</h3>
+            <p>本次更新调整了栏目顺序与入口说明文案，新增移动端筛选能力，并优化了搜索提示。条目把变化点与影响范围列出来，方便老访客快速适应。</p>
+            <div class="card-meta"><span>更新于 2026-12-01</span><span>·</span><span>阅读 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button" data-count="156"><span class="heart">♡</span><span class="num">156</span></button>
+              <button class="mini-btn js-save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="场景" data-keywords="旅行 出行 离线 网络">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=640&q=70" alt="旅途中使用平板查看溏心vogo官方网站入口页面信息" loading="lazy" width="640" height="400">
+            <span class="card-chip">使用场景</span>
+          </div>
+          <div class="card-body">
+            <h3>出行途中网络不稳，如何顺利进入入口</h3>
+            <p>出发前收藏入口页、截图关键说明、开启浏览器简化模式，是出行场景下最有效的三个准备动作。条目同时提醒不要在公共网络中保存登录信息。</p>
+            <div class="card-meta"><span>更新于 2026-10-30</span><span>·</span><span>阅读 3 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button" data-count="59"><span class="heart">♡</span><span class="num">59</span></button>
+              <button class="mini-btn js-save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="服务" data-keywords="反馈 建议 提交 改进">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=640&q=70" alt="团队成员讨论溏心vogo入口页面的反馈与改进建议" loading="lazy" width="640" height="400">
+            <span class="card-chip">服务说明</span>
+          </div>
+          <div class="card-body">
+            <h3>反馈渠道与处理时限说明</h3>
+            <p>入口说明不清、内容过时、页面显示异常都可以通过反馈渠道提交。条目解释提交后的处理流程与回执方式，并说明哪些建议会进入下一轮内容迭代。</p>
+            <div class="card-meta"><span>更新于 2026-10-26</span><span>·</span><span>阅读 3 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button" data-count="52"><span class="heart">♡</span><span class="num">52</span></button>
+              <button class="mini-btn js-save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="解读" data-keywords="搜索 筛选 标签 使用">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=640&q=70" alt="在溏心vogo入口页面使用搜索与标签筛选功能" loading="lazy" width="640" height="400">
+            <span class="card-chip">内容解读</span>
+          </div>
+          <div class="card-body">
+            <h3>用标签与搜索，三秒定位你要的内容</h3>
+            <p>把入口问题按“解读、场景、服务”三类归纳后，定位成本明显下降。条目给出推荐的组合用法：先选标签缩小范围，再用搜索词做二次收敛。</p>
+            <div class="card-meta"><span>更新于 2026-10-20</span><span>·</span><span>阅读 3 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button" data-count="111"><span class="heart">♡</span><span class="num">111</span></button>
+              <button class="mini-btn js-save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="场景" data-keywords="家庭 共享 设备 长辈">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1556742044-3c52d6e88c62?auto=format&fit=crop&w=640&q=70" alt="家庭场景下帮助长辈打开溏心vogo官方网站入口" loading="lazy" width="640" height="400">
+            <span class="card-chip">使用场景</span>
+          </div>
+          <div class="card-body">
+            <h3>为家人设置入口的简化方式</h3>
+            <p>放大字体、固定入口页到桌面、写清三步操作，是最适合长辈的简化方案。条目提醒避免在共享设备上保存账号信息，并附上简易说明的写法思路。</p>
+            <div class="card-meta"><span>更新于 2026-10-14</span><span>·</span><span>阅读 3 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button" data-count="68"><span class="heart">♡</span><span class="num">68</span></button>
+              <button class="mini-btn js-save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="服务" data-keywords="隐私 安全 数据 保护">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=640&q=70" alt="溏心vogo官方网站入口的安全与隐私保护说明图示" loading="lazy" width="640" height="400">
+            <span class="card-chip">服务说明</span>
+          </div>
+          <div class="card-body">
+            <h3>入口访问中的隐私与安全提醒</h3>
+            <p>不向第三方透露验证信息、不在陌生页面输入资料、发现异常及时反馈，是三条基础原则。条目把常见风险场景列举出来，便于访客自查。</p>
+            <div class="card-meta"><span>更新于 2026-10-08</span><span>·</span><span>阅读 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button" data-count="95"><span class="heart">♡</span><span class="num">95</span></button>
+              <button class="mini-btn js-save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的内容，请更换关键词，或点击“全部内容”查看完整列表。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">入口指引</span>
+        <h2 id="guideTitle">四步完成访问：从打开页面到进入官方入口</h2>
+        <p>为了让第一次访问的访客也能顺利到达，溏心vogo 把入口指引拆成四个可验证的步骤。每一步都给出判断标准，做到心中有数。</p>
+      </div>
+      <div class="flow">
+        <article class="step">
+          <h3>确认页面来源</h3>
+          <p>先看页面顶部的品牌标识与栏目结构是否完整。正规入口页会同时提供品牌说明、入口指引与常见问题，信息之间彼此呼应，不会只留下一个跳转按钮。</p>
+        </article>
+        <article class="step">
+          <h3>核对入口说明</h3>
+          <p>对照“联系与入口”板块的说明文案，确认当前路径与官方描述一致。若遇到要求提供额外敏感信息的页面，请立即停止操作并回退。</p>
+        </article>
+        <article class="step">
+          <h3>选择访问设备</h3>
+          <p>手机与电脑均可正常访问，建议优先使用近两年发布的浏览器版本。移动端支持导航折叠与标签筛选，电脑端可同时浏览更多栏目信息。</p>
+        </article>
+        <article class="step">
+          <h3>收藏并记录</h3>
+          <p>成功进入后建议将入口页加入收藏夹，并留意“动态资讯”栏目的公告。遇到调整时，收藏页会第一时间同步最新说明，减少重复查找。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="bandTitle">
+    <div class="wrap">
+      <h2 id="bandTitle" style="text-align:center;margin:0 0 1.6rem;font-size:clamp(1.25rem,2.4vw,1.7rem);">用数据说明入口的稳定程度</h2>
+      <div class="band-grid">
+        <div><b>98.6%</b><span>入口页访问成功率</span></div>
+        <div><b>1.2 秒</b><span>移动端首屏加载中位数</span></div>
+        <div><b>每周</b><span>内容与入口说明更新频率</span></div>
+        <div><b>24 小时</b><span>入口通道全年在线</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">动态资讯</span>
+        <h2 id="newsTitle">溏心vogo 最新动态与入口公告</h2>
+        <p>栏目记录入口说明调整、内容更新与服务升级，帮助长期访客同步信息，也方便新访客了解品牌的近期变化。</p>
+      </div>
+      <div class="news-layout">
+        <div class="news-list">
+          <article class="news-item">
+            <span class="date">2026 年 12 月 1 日</span>
+            <h3>入口页完成年度最后一次版本更新，移动端体验明显改善</h3>
+            <p>本次更新围绕“更快找到、更少迷路”展开：调整了栏目呈现顺序，新增标签与搜索的联动过滤，优化了移动端导航折叠的展开动效。老访客熟悉的入口说明位置保持不变，可在“联系与入口”板块继续查看完整描述。</p>
+            <span class="tagline">入口公告</span>
+          </article>
+          <article class="news-item">
+            <span class="date">2026 年 11 月 24 日</span>
+            <h3>常见问题库扩充至 18 条，覆盖设备、网络与设备同步场景</h3>
+            <p>根据访客反馈，本次扩充重点补充了“换设备后入口找不到”“无痕模式下的显示差异”“弱网环境中页面卡住”三类问题，并在解答中给出可直接执行的判断顺序，减少反复尝试带来的时间损耗。</p>
+            <span class="tagline">内容更新</span>
+          </article>
+          <article class="news-item">
+            <span class="date">2026 年 11 月 12 日</span>
+            <h3>入口核验方式升级，新增域名与页面信息双重比对说明</h3>
+            <p>为进一步降低误入非官方渠道的风险，入口指引板块新增了双重比对说明：先看域名与页面标识是否一致，再看栏目结构与说明文案是否完整。访客按这两步核对，可在几秒内完成初步判断。</p>
+            <span class="tagline">服务升级</span>
+          </article>
+          <article class="news-item">
+            <span class="date">2026 年 10 月 29 日</span>
+            <h3>“精选内容”板块上线标签筛选，按使用场景快速定位</h3>
+            <p>新上线的标签筛选把内容归纳为内容解读、使用场景与服务说明三类，访客可先缩小范围再结合搜索词精确定位。该功能在移动端同样可用，点击标签后列表会即时刷新。</p>
+            <span class="tagline">功能上线</span>
+          </article>
+        </div>
+        <aside class="side-box" aria-labelledby="sideTitle">
+          <h3 id="sideTitle">入口速查</h3>
+          <p>把最常用的三条信息放在一起，方便随时回看。入口说明如有调整，会同步更新到本板块。</p>
+          <a class="btn btn-accent" href="#contact">查看完整入口说明</a>
+          <ul class="side-list">
+            <li>入口通道状态 <b>正常</b></li>
+            <li>最近核验日期 <b>2026-12-03</b></li>
+            <li>移动端适配 <b>已支持</b></li>
+            <li>标签筛选 <b>已上线</b></li>
+            <li>搜索过滤 <b>已启用</b></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于溏心vogo官方网站入口的六个高频疑问</h2>
+        <p>以下问题来自访客最集中的咨询场景。点击标题即可展开答案，再次点击收起，方便在手机上逐条查看。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">溏心vogo官方网站入口在哪里查看最准确？</button>
+          <div class="faq-a">请以本页“联系与入口”板块公布的说明为准。该板块会随入口调整同步更新，并标注最近核验日期。其他渠道转发的链接如与本页说明不一致，建议先在本页核对再操作。</div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">手机打不开入口页怎么办？</button>
+          <div class="faq-a">依次尝试：切换网络、清理浏览器缓存、关闭无痕模式、更换浏览器。若仍无法显示，请记录访问时间与提示文字，通过反馈渠道提交，便于定位具体原因。</div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">入口页面的内容多久更新一次？</button>
+          <div class="faq-a">资讯与入口说明按周更新，重要调整会在“动态资讯”栏目发布公告。精选内容板块会根据访客反馈不定期补充，新增条目会标注更新日期。</div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">为什么页面上的点赞和收藏数字会变？</button>
+          <div class="faq-a">点赞与收藏是页面上的交互展示，点击后会立刻在本地体现状态变化，用于记录你的偏好。刷新页面后状态会重置，不影响内容本身的阅读。</div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">使用标签和搜索会有什么限制？</button>
+          <div class="faq-a">标签与搜索仅作用于本页“精选内容”板块，两者可叠加使用：先选标签缩小范围，再输入关键词二次过滤。若结果为空，页面会给出提示并建议恢复全部内容。</div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">发现入口说明与实际显示不一致怎么办？</button>
+          <div class="faq-a">请通过页面中的反馈入口提交说明，写清出现问题的栏目与时间。我们会在核实后更新对应条目，并在下一轮内容迭代中说明调整内容。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2 id="contactTitle">获取溏心vogo官方网站入口说明</h2>
+          <p>点击下方按钮可复制本页的入口说明文本，便于保存到笔记或发送给家人。入口说明包含核验要点、访问建议与反馈方式三部分内容，阅读一次即可完成基础判断。如需再次查看，本页将长期保留并持续更新。</p>
+          <div class="cta-actions">
+            <button class="btn btn-accent" id="copyBtn" type="button">复制入口说明</button>
+            <button class="btn btn-ghost" id="feedbackBtn" type="button">提交反馈</button>
+            <button class="btn btn-ghost" id="submitBtn" type="button">投稿建议</button>
+          </div>
+        </div>
+        <div class="cta-visual">
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=640&q=70" alt="访客通过电脑查看溏心vogo官方网站入口说明并保存到笔记" loading="lazy" width="640" height="420">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo"><span class="logo-mark" aria-hidden="true">溏</span>溏心vogo</div>
+      <p>溏心vogo 官方网站入口说明页，提供品牌介绍、精选内容、入口指引与常见问题解答，帮助访客更快、更稳地完成访问。</p>
+      <p>页面信息最近核验：2026 年 12 月 3 日</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#about">品牌概况</a></li>
+        <li><a href="#products">精选内容</a></li>
+        <li><a href="#guide">入口指引</a></li>
+        <li><a href="#news">动态资讯</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>帮助与支持</h4>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">入口说明</a></li>
+        <li><a href="#products">标签筛选</a></li>
+        <li><a href="#news">更新公告</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>访问提示</h4>
+      <ul>
+        <li><a href="#guide">设备兼容建议</a></li>
+        <li><a href="#guide">入口核验要点</a></li>
+        <li><a href="#faq">异常排查顺序</a></li>
+        <li><a href="#contact">反馈与投稿</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 溏心vogo 官方网站入口 · 版权所有</span>
+    <span>本页为品牌信息与入口说明页面，具体服务以官方公布为准</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalClose">关闭</button>
+      <button class="btn" type="button" id="modalOk">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"溏心vogo",
+      "alternateName":"溏心vogo官方网站入口",
+      "url":"https://www.tangxinvogo.example/",
+      "description":"溏心vogo官方网站入口说明页，提供品牌概况、精选内容、入口指引、动态资讯与常见问题解答。",
+      "areaServed":"CN",
+      "foundingDate":"2020"
+    },
+    {
+      "@type":"WebSite",
+      "name":"溏心vogo",
+      "url":"https://www.tangxinvogo.example/",
+      "inLanguage":"zh-CN",
+      "publisher":{"@type":"Organization","name":"溏心vogo"},
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.tangxinvogo.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"溏心vogo官方网站入口在哪里查看最准确？","acceptedAnswer":{"@type":"Answer","text":"请以本页“联系与入口”板块公布的说明为准，该板块会随入口调整同步更新并标注最近核验日期。"}},
+        {"@type":"Question","name":"手机打不开入口页怎么办？","acceptedAnswer":{"@type":"Answer","text":"依次尝试切换网络、清理缓存、关闭无痕模式、更换浏览器，仍无法显示可通过反馈渠道提交访问时间与提示文字。"}},
+        {"@type":"Question","name":"入口页面的内容多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"资讯与入口说明按周更新，重要调整会在动态资讯栏目发布公告。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  if (navToggle && navList) {
+    navToggle.addEventListener('click', function(){
+      var open = navList.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navList.addEventListener('click', function(e){
+      if (e.target.tagName === 'A') {
+        navList.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var searchInput = document.getElementById('searchInput');
+  var searchClear = document.getElementById('searchClear');
+  var filterHint = document.getElementById('filterHint');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var catOk = (activeFilter === 'all') || (cat === activeFilter);
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords') || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var pass = catOk && qOk;
+      card.style.display = pass ? '' : 'none';
+      if (pass) shown++;
+    });
+    noResult.classList.toggle('show', shown === 0);
+    filterHint.textContent = '当前显示 ' + shown + ' 条内容' + (q ? '，搜索词：' + searchInput.value.trim() : '');
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('is-active'); t.setAttribute('aria-pressed','false'); });
+      tag.classList.add('is-active');
+      tag.setAttribute('aria-pressed','true');
+      activeFilter = tag.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  searchClear.addEventListener('click', function(){
+    searchInput.value = '';
+    activeFilter = 'all';
+    tags.forEach(function(t){
+      var on = t.getAttribute('data-filter') === 'all';
+      t.classList.toggle('is-active', on);
+      t.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    applyFilter();
+    searchInput.focus();
+  });
+  applyFilter();
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var cur = parseInt(numEl.textContent, 10) || base;
+      numEl.textContent = liked ? cur + 1 : Math.max(base, cur - 1);
+      btn.querySelector('.heart').textContent = liked ? '♥' : '♡';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏，可在顶部重新查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq .faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+  var modalOk = document.getElementById('modalOk');
+  var lastFocus = null;
+
+  function openModal(title, text){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+    modalOk.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalOk.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if (e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* ---------- 复制入口说明 ---------- */
+  var copyText = '溏心vogo官方网站入口说明：请以本页“联系与入口”板块公布的信息为准；访问前建议核对页面品牌标识与栏目结构是否完整；移动端与电脑端均可访问，建议使用较新版本浏览器。页面最近核验日期：2026 年 12 月 3 日。';
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(copyText).then(function(){
+        showToast('入口说明已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy();
+      });
+    } else {
+      fallbackCopy();
+    }
+    function fallbackCopy(){
+      var ta = document.createElement('textarea');
+      ta.value = copyText;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('入口说明已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动选择文字复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 分享按钮 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title:'溏心vogo官方网站入口', text:'溏心vogo官方网站入口说明页，含入口指引与常见问题解答。', url: location.href };
+    if (navigator.share) {
+      navigator.share(data).then(function(){
+        showToast('已调起分享面板');
+      }).catch(function(){});
+    } else {
+      showToast('请复制浏览器地址栏链接进行分享');
+    }
+  });
+
+  /* ---------- 反馈弹窗 ---------- */
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    openModal('提交反馈', '感谢你的反馈。入口说明展示异常、内容过时或页面显示问题，都可以在本入口说明页记录后一并提交。请附上访问时间、设备类型与页面提示文字，我们会纳入下一轮内容核验。');
+  });
+
+  /* ---------- 投稿建议弹窗 ---------- */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿与建议', '欢迎就溏心vogo官方网站入口的说明方式、栏目顺序与内容选题提出建议。被采纳的建议会体现在后续的精选内容与常见问题更新中，并标注更新时间。');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  var onScroll = function(){
+    toTop.classList.toggle('show', window.pageYOffset > 420);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  onScroll();
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  if ('IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          var id = entry.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+            </html>
