@@ -1,0 +1,902 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角今日社区_海角今日社区热点_海角今日社区生活资讯</title>
+<meta name="description" content="海角今日社区是面向海角片区居民的生活资讯平台，汇集今日社区热点、邻里动态、便民服务与活动预告，让日常信息更贴近生活。">
+<meta name="keywords" content="海角今日社区,海角社区热点,海角便民资讯,海角邻里动态">
+<meta name="theme-color" content="#0f3d3e">
+<link rel="canonical" href="https://www.haijiaojinri.example/">
+<meta property="og:title" content="海角今日社区_海角今日社区热点_海角今日社区生活资讯">
+<meta property="og:description" content="海角今日社区是面向海角片区居民的生活资讯平台，汇集今日社区热点、邻里动态、便民服务与活动预告。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角今日社区",
+  "alternateName": "海角社区",
+  "url": "https://www.haijiaojinri.example/",
+  "description": "海角今日社区是面向海角片区居民的生活资讯平台，汇集今日社区热点、邻里动态、便民服务与活动预告。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "海角今日社区编辑部",
+    "url": "https://www.haijiaojinri.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f3d3e;
+  --brand-2:#146a63;
+  --accent:#e0a33a;
+  --accent-2:#f0c46a;
+  --ink:#12211f;
+  --ink-2:#3c4f4c;
+  --line:#d7e3e0;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --muted:#6b7f7c;
+  --shadow:0 6px 24px rgba(15,61,62,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.55rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.15rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.93rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:#e3efec;color:var(--brand);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 500px at 12% -10%,rgba(20,106,99,.20),transparent 60%),
+    radial-gradient(900px 420px at 95% 10%,rgba(224,163,58,.22),transparent 60%),
+    linear-gradient(180deg,#eef6f4,#f7fbfa);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+  padding:3.5rem 0 3.2rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#e3efec;color:var(--brand);border-radius:999px;
+  padding:.3rem .85rem;font-size:.82rem;font-weight:700;letter-spacing:.4px;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(1.7rem,4.2vw,2.85rem);line-height:1.25;margin:1rem 0 .8rem;color:var(--brand);letter-spacing:-.5px}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.5rem;max-width:44em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;
+  padding:.72rem 1.25rem;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:var(--brand)}
+.today-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.today-list li{display:flex;gap:.65rem;align-items:flex-start;font-size:.93rem;color:var(--ink-2)}
+.today-list .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:.55rem;flex:0 0 auto}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;
+  border-top:1px dashed var(--line);padding-top:1.4rem;
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0;color:var(--brand)}
+.section-head .sub{font-size:.9rem;color:var(--muted);margin:.3rem 0 0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* search + filter */
+.tools{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 260px;min-width:220px}
+.search-box input{
+  width:100%;padding:.7rem 2.4rem .7rem 2.4rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(20,106,99,.15)}
+.search-box .ico{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--muted)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .85rem;font-size:.85rem;cursor:pointer;font-weight:600;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-hint{font-size:.85rem;color:var(--muted);margin:-.6rem 0 1rem;min-height:1.2em}
+
+/* news grid */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c2d8d3}
+.card .thumb{aspect-ratio:16/10;width:100%;object-fit:cover;background:#e3efec}
+.card-body{padding:1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:#e3efec;border-radius:999px;padding:.15rem .65rem;
+}
+.card h3{font-size:1.02rem;margin:0;line-height:1.45;color:var(--ink)}
+.card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.meta{display:flex;align-items:center;gap:.8rem;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.5rem}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.22rem .6rem;font-size:.78rem;cursor:pointer;color:var(--muted);font-weight:700;
+  display:inline-flex;gap:.3rem;align-items:center;transition:.18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fff4e0;border-color:var(--accent);color:#a86f12}
+.empty{padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.split h2{margin-top:0}
+.split ul{padding-left:1.1rem;color:var(--ink-2)}
+.split li{margin-bottom:.45rem}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.service{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .2s,border-color .2s,box-shadow .2s;
+}
+.service:hover{transform:translateY(-4px);border-color:#c2d8d3;box-shadow:var(--shadow)}
+.service .icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:#e3efec;color:var(--brand);margin-bottom:.8rem;
+}
+.service h3{font-size:1.02rem;margin:0 0 .35rem;color:var(--brand)}
+.service p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin:0}
+.timeline::before{content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),#cfe3df)}
+.timeline li{list-style:none;position:relative;margin-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.38rem;top:.5rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:3px solid var(--accent);
+}
+.timeline time{font-size:.8rem;font-weight:700;color:var(--accent-2);background:#fff4e0;border-radius:999px;padding:.1rem .6rem}
+.timeline h3{margin:.5rem 0 .25rem;font-size:1rem;color:var(--ink)}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* quotes */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.quote{
+  background:linear-gradient(160deg,#fff,#f1f8f7);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;position:relative;
+}
+.quote p{margin:0 0 .9rem;color:var(--ink-2);font-size:.94rem}
+.quote .who{display:flex;align-items:center;gap:.6rem;font-size:.86rem;font-weight:700;color:var(--brand)}
+.quote .who img{width:2.2rem;height:2.2rem;border-radius:50%;object-fit:cover}
+.quote::after{content:"”";position:absolute;right:1rem;top:.4rem;font-size:2.6rem;color:#d6e8e4;font-family:Georgia,serif}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item .ans{padding:0 1.1rem 0;max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .ans{padding-bottom:1.05rem;max-height:340px}
+.faq-item .plus{transition:transform .25s;color:var(--accent);font-size:1.2rem;line-height:1}
+.faq-item.open .plus{transform:rotate(45deg)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#146a63);
+  color:#fff;border-radius:22px;padding:2.4rem clamp(1.2rem,4vw,3rem);
+  display:flex;gap:1.6rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.2rem,2.4vw,1.6rem);color:#fff}
+.cta-band p{margin:0;color:#d8ece8;max-width:46em;font-size:.95rem}
+.cta-band .btn-primary{background:var(--accent);color:#2b1d00}
+.cta-band .btn-primary:hover{background:var(--accent-2);color:#2b1d00}
+.cta-band .btn-ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
+.cta-band .btn-ghost:hover{border-color:#fff;color:#fff;background:rgba(255,255,255,.1)}
+
+/* footer */
+.site-footer{background:#0d2f30;color:#c9ddda;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;color:#a9c5c1;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#c9ddda;font-size:.9rem}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fb0ac;
+}
+
+/* float actions */
+.floats{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:column;gap:.6rem;z-index:60}
+.float-btn{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--brand);font-size:1rem;cursor:pointer;display:grid;place-items:center;box-shadow:var(--shadow);
+  transition:transform .18s,background .18s,color .18s,opacity .25s;
+}
+.float-btn:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+#toTop{opacity:0;pointer-events:none}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);opacity:0;
+  background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:var(--shadow);z-index:90;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.2rem;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .7rem}
+  .header-inner{position:relative;flex-wrap:wrap}
+  section{padding:2.4rem 0}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .cta-band{padding:1.8rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .news-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .tools{gap:.6rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="海角今日社区 首页">
+      <span class="logo-mark" aria-hidden="true">海</span>
+      海角今日社区
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <a href="#today" aria-current="true">今日热点</a>
+      <a href="#story">社区故事</a>
+      <a href="#services">便民服务</a>
+      <a href="#timeline">近期动态</a>
+      <a href="#voices">邻里声音</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">海角街道居民的日常信息站</span>
+        <h1 id="hero-title">海角今日社区：把片区里今天发生的事，讲给每一位邻居听</h1>
+        <p class="lead">
+          海角今日社区每天记录海角片区的真实节奏：早市的开门时间、公交线路的临时调整、社区食堂的新菜单、
+          傍晚广场的排期，以及那些值得被认真对待的邻里小事。我们不追热点，只把与生活有关的信息整理清楚，
+          让你在出门之前就知道今天该往哪走、能办成什么事。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#today">查看今日热点</a>
+          <a class="btn btn-ghost" href="#services">便民服务清单</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>18</b><span>个常用办事点实时更新</span></div>
+          <div class="stat"><b>96</b><span>位街道志愿者参与采集</span></div>
+          <div class="stat"><b>7:00</b><span>每日早间信息播报时间</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日速览">
+        <h2>今日速览 · 12月3日</h2>
+        <ul class="today-list">
+          <li><span class="dot" aria-hidden="true"></span><span>海角东巷早市延长营业至上午十点半，便民修鞋摊移至入口第二排。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>海角线三路首班车提前五分钟，站点公告已更新。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>社区食堂今日新增两款时令家常菜，午市供应量增加三成。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>老码头文化广场今晚七点放映社区影像，座位先到先得。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>片区水电巡检预告：明早八点起分段作业，预计两小时恢复。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- TODAY NEWS -->
+  <section id="today" aria-labelledby="today-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="today-title">海角今日社区热点</h2>
+          <p class="sub">按主题筛选，快速找到你关心的那一条。</p>
+        </div>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label class="skip" for="searchInput">搜索社区热点</label>
+          <input id="searchInput" type="search" placeholder="搜索社区热点，如：食堂、公交、活动…" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="交通">交通</button>
+          <button class="chip" data-tag="便民">便民</button>
+          <button class="chip" data-tag="活动">活动</button>
+          <button class="chip" data-tag="邻里">邻里</button>
+          <button class="chip" data-tag="环境">环境</button>
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="card" data-tag="交通">
+          <img class="thumb" src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="海角片区的城市道路与早班公交经过的街口" loading="lazy">
+          <div class="card-body">
+            <span class="tag">交通</span>
+            <h3>海角线三路首班车提前，早高峰换乘更从容</h3>
+            <p>根据运营方最新时刻表，海角线三路首班车提前五分钟发车，换乘通道同步开放。早晚高峰时段建议优先选择东侧站台。</p>
+            <div class="meta">
+              <span>12月3日</span>
+              <span>阅读 1.2k</span>
+              <button class="like-btn" data-count="86" aria-label="为这条热点点赞">♥ <span>86</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="便民">
+          <img class="thumb" src="https://images.unsplash.com/photo-1533900298318-6b8da08a523e?auto=format&fit=crop&w=800&q=70" alt="海角社区食堂档口正在准备午市家常菜" loading="lazy">
+          <div class="card-body">
+            <span class="tag">便民</span>
+            <h3>社区食堂午市上新，两款时令菜按份供应</h3>
+            <p>本周起社区食堂增加时令蔬菜与炖汤，午市供应量提升，取餐窗口增设"快取"通道，减少排队时间。</p>
+            <div class="meta">
+              <span>12月3日</span>
+              <span>阅读 980</span>
+              <button class="like-btn" data-count="64" aria-label="为这条热点点赞">♥ <span>64</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="活动">
+          <img class="thumb" src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=70" alt="海角老码头文化广场傍晚的露天活动现场" loading="lazy">
+          <div class="card-body">
+            <span class="tag">活动</span>
+            <h3>老码头广场影像夜，翻出片区的老照片</h3>
+            <p>今晚七点，老码头文化广场放映社区影像集，内容包括码头旧貌、老街生活与近年改造记录，无需报名。</p>
+            <div class="meta">
+              <span>12月3日</span>
+              <span>阅读 1.5k</span>
+              <button class="like-btn" data-count="121" aria-label="为这条热点点赞">♥ <span>121</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="邻里">
+          <img class="thumb" src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=70" alt="海角片区居民在楼院内交谈的邻里日常" loading="lazy">
+          <div class="card-body">
+            <span class="tag">邻里</span>
+            <h3>楼院协商会：把加装路灯的事定下来</h3>
+            <p>上一周的楼院协商会确定了三处路灯加装点位，志愿者本周开始核对用电线路，居民可在公告栏补充意见。</p>
+            <div class="meta">
+              <span>12月2日</span>
+              <span>阅读 760</span>
+              <button class="like-btn" data-count="48" aria-label="为这条热点点赞">♥ <span>48</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="环境">
+          <img class="thumb" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="海角滨水步道旁的绿化带与清理后的步行环境" loading="lazy">
+          <div class="card-body">
+            <span class="tag">环境</span>
+            <h3>滨水步道绿化补植完成，秋末清扫进入收尾</h3>
+            <p>滨水步道沿线补植灌木二百余株，落叶清扫安排到本周末结束。步行时请留意临时围挡，绕行标识已就位。</p>
+            <div class="meta">
+              <span>12月2日</span>
+              <span>阅读 690</span>
+              <button class="like-btn" data-count="39" aria-label="为这条热点点赞">♥ <span>39</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="便民">
+          <img class="thumb" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="海角海岸线上晨间散步的居民与清晰的潮汐提示牌" loading="lazy">
+          <div class="card-body">
+            <span class="tag">便民</span>
+            <h3>海岸线步道潮汐提示牌更新，晨练更安心</h3>
+            <p>新提示牌标注了当日高潮时段与安全行走范围，配有夜间反光条。晨练居民可先看牌子再下到临水段。</p>
+            <div class="meta">
+              <span>12月1日</span>
+              <span>阅读 830</span>
+              <button class="like-btn" data-count="57" aria-label="为这条热点点赞">♥ <span>57</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="活动">
+          <img class="thumb" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=70" alt="海角片区居民参与的周末手作市集摊位" loading="lazy">
+          <div class="card-body">
+            <span class="tag">活动</span>
+            <h3>周末手作市集摊位名单公布，新增旧物修补区</h3>
+            <p>市集设于中庭空地，共二十四个摊位，其中六个为旧物修补与工具借用。摊主以本地居民为主。</p>
+            <div class="meta">
+              <span>12月1日</span>
+              <span>阅读 1.1k</span>
+              <button class="like-btn" data-count="95" aria-label="为这条热点点赞">♥ <span>95</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="邻里">
+          <img class="thumb" src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=70" alt="海角片区志愿者在楼栋公告栏前核对信息" loading="lazy">
+          <div class="card-body">
+            <span class="tag">邻里</span>
+            <h3>志愿信息员培训结束，新增十二个采集点位</h3>
+            <p>新加入的信息员覆盖东巷、西湾与老码头三片区域，负责每日核实门店营业与公共设施状态，信息当日上传。</p>
+            <div class="meta">
+              <span>11月30日</span>
+              <span>阅读 610</span>
+              <button class="like-btn" data-count="42" aria-label="为这条热点点赞">♥ <span>42</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>暂时没有匹配的海角今日社区热点，换个关键词试试，或清空筛选查看全部内容。</div>
+    </div>
+  </section>
+
+  <!-- STORY SPLIT -->
+  <section id="story" class="alt" aria-labelledby="story-title">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">社区故事</span>
+        <h2 id="story-title">一条街的日常，靠许多细碎的记录拼起来</h2>
+        <p>
+          海角今日社区的内容并不复杂：谁家店铺今天提前关门，哪条巷口的台阶需要修，哪位老人需要有人帮忙把米扛上三楼。
+          这些信息散落在不同的口耳相传里，我们做的事，是让它们有一个固定的地方被看见、被核对、被回应。
+        </p>
+        <p>
+          每天清晨七点，信息员会沿着固定路线走一遍。早市的摊位在不在、公告栏有没有新通知、公共自行车桩是否可用、
+          垃圾收纳点的清运是否按时——这些确认之后才进入今日栏目。到了傍晚，我们再补一次，把变化写清楚。
+        </p>
+        <ul>
+          <li><strong>先核实再发布：</strong>每条信息至少经两名信息员交叉确认。</li>
+          <li><strong>标注时效：</strong>临时调整类信息会写明生效与结束时间。</li>
+          <li><strong>留出回音：</strong>居民在评论里补充的细节，会合入下一条更新。</li>
+          <li><strong>不打扰：</strong>不做推送轰炸，一天只做早、晚两次集中播报。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=70" alt="海角片区傍晚时分亮起路灯的街道与人行步道" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="services-title">便民服务与办事指引</h2>
+          <p class="sub">海角今日社区把常用事项集中整理，省去来回问的时间。</p>
+        </div>
+      </div>
+      <div class="services">
+        <div class="service">
+          <div class="icon" aria-hidden="true">🚌</div>
+          <h3>出行与线路</h3>
+          <p>片区公交时刻、临时改道、共享单车停放点与无障碍通道状态，每日更新一次，遇调整当日加更。</p>
+        </div>
+        <div class="service">
+          <div class="icon" aria-hidden="true">🏪</div>
+          <h3>街区门店动态</h3>
+          <p>早市、修配、干洗、理发等常用门店的营业时间与休息日提示，避免白跑一趟。</p>
+        </div>
+        <div class="service">
+          <div class="icon" aria-hidden="true">🍚</div>
+          <h3>社区食堂与助餐</h3>
+          <p>每日菜单、供应时段、老年人助餐办理方式与自提点位置，午市高峰可先看快取窗口开放情况。</p>
+        </div>
+        <div class="service">
+          <div class="icon" aria-hidden="true">🔧</div>
+          <h3>维修与巡检预告</h3>
+          <p>水电巡检、楼道灯更换、下水疏通等作业时间与影响范围提前一天公告。</p>
+        </div>
+        <div class="service">
+          <div class="icon" aria-hidden="true">🌿</div>
+          <h3>环境与绿化</h3>
+          <p>清扫时段、绿化补植进度、垃圾分类投放点到点情况，以及步道围挡绕行提示。</p>
+        </div>
+        <div class="service">
+          <div class="icon" aria-hidden="true">🤝</div>
+          <h3>邻里互助登记</h3>
+          <p>需要帮忙搬运、陪同办事或有闲置工具可出借，可在互助栏登记，信息员协助对接。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" class="alt" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="timeline-title">近期社区动态时间线</h2>
+          <p class="sub">从协商到落实，把过程一并留下来。</p>
+        </div>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-03">12月3日</time>
+          <h3>东巷早市延长营业，修鞋摊位移位完成</h3>
+          <p>早市管理方与摊主协商后，将营业时间延至上午十点半。入口第二排划出固定区域供修鞋与配钥匙摊位使用，通道宽度保持不变。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-02">12月2日</time>
+          <h3>楼院协商会确认三处路灯点位</h3>
+          <p>协商会现场核对了线路走向与遮挡情况，最终确定路口转角、楼院入口与公共晾晒区三处加装位置，预计本月内完成。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">12月1日</time>
+          <h3>滨水步道绿化补植与清扫收尾</h3>
+          <p>沿线灌木补植完成，清扫队伍进入收尾阶段。围挡保留至本周末，步行居民可循标识绕行至内侧通道。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-30">11月30日</time>
+          <h3>信息员培训与采集点位调整</h3>
+          <p>新增十二个采集点位覆盖东巷、西湾与老码头区域。培训重点为信息核对流程、时效标注与突发情况的处理方式。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-28">11月28日</time>
+          <h3>社区食堂"快取"通道试运行结束</h3>
+          <p>试运行期间午市平均排队时间下降。正式运行后，快取通道在午市十一点二十分至十二点四十分开放。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="voices-title">邻里声音</h2>
+          <p class="sub">来自海角片区居民的补充与反馈。</p>
+        </div>
+      </div>
+      <div class="quotes">
+        <div class="quote">
+          <p>早市延时对我这种上晚班的人太友好了。以前下班回来菜摊都收了，现在十点半之前赶到还能挑到新鲜的。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="海角东巷居民林女士的头像" loading="lazy">
+            林女士 · 东巷居民
+          </div>
+        </div>
+        <div class="quote">
+          <p>我更看重信息的准确。上次公告说修路封了两天，结果一天就通了，当天下午就看到社区把时间改过来了，这种及时很关键。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="海角西湾居民周先生的头像" loading="lazy">
+            周先生 · 西湾居民
+          </div>
+        </div>
+        <div class="quote">
+          <p>退休以后我每天早上去步道走一圈，潮汐提示牌一换，心里就踏实多了，不用每次都猜今天水位到哪。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=120&q=70" alt="海角退休居民陈阿姨的头像" loading="lazy">
+            陈阿姨 · 片区退休居民
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="faq-title">关于海角今日社区的常见问题</h2>
+          <p class="sub">有疑问？这里先做统一说明。</p>
+        </div>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">海角今日社区的信息多久更新一次？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>每日固定两次集中更新，分别在早上七点与傍晚六点。遇到临时封路、停水停电或活动取消等情况，会在确认后当次加更，并在条目上标注生效与结束时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">可以补充或更正信息吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>可以。每条热点下方都开放补充入口，信息员会把居民提供的细节与现场照片一并核对；确认无误后合入正文，并在动态时间线里留痕。涉及争议性内容，我们会标明尚未核实的部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">社区食堂的助餐需要提前登记吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>普通用餐无需登记，按供应时段前往即可。老年人助餐补贴需先做一次资格登记，办理时间与所需材料在便民服务栏的服务说明里已经写清楚，建议避开午市高峰办理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">页面上的搜索和筛选是怎么工作的？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>搜索与标签筛选都在浏览器本地完成，输入关键词或选择主题标签后会即时过滤当前页面上的热点条目，不会产生页面跳转，也不会把你的输入发送到服务端。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">怎样成为信息员或志愿者？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>片区居民均可报名，重点看是否愿意每天固定走一段路线并如实记录。报名后可先跟随一位老信息员走两天，熟悉核对流程与发布规范，再独立负责采集点位。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">每天出门前，先看一眼海角今日社区</h2>
+          <p>把片区里正在发生的事收在同一个地方，让通勤、买菜、办事和散步都少走一点弯路。</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#today">回到今日热点</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>海角今日社区</h3>
+        <p>面向海角片区的日常信息平台，记录热点、邻里动态与便民服务，每日早晚两次更新，力求准确、及时、可追溯。</p>
+        <p>内容由片区信息员与居民共同维护，欢迎补充与更正。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#today">海角今日社区热点</a></li>
+          <li><a href="#story">社区故事</a></li>
+          <li><a href="#services">便民服务</a></li>
+          <li><a href="#timeline">近期动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常用主题</h3>
+        <ul>
+          <li><a href="#today">片区交通调整</a></li>
+          <li><a href="#services">社区食堂菜单</a></li>
+          <li><a href="#services">维修与巡检预告</a></li>
+          <li><a href="#services">邻里互助登记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#faq">成为信息员</a></li>
+          <li><a href="#voices">提交邻里反馈</a></li>
+          <li><a href="#faq">信息更正说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角今日社区编辑部 · 海角片区生活资讯</span>
+      <span>更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floats">
+  <button class="float-btn" id="toTop" type="button" aria-label="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){
+      if(i === idx) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+
+  /* 搜索与标签筛选 */
+  var grid = document.getElementById('newsGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input = document.getElementById('searchInput');
+  var hint = document.getElementById('searchHint');
+  var empty = document.getElementById('emptyState');
+  var activeTag = '全部';
+
+  function filter(){
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var okTag = (activeTag === '全部') || (tag === activeTag);
+      var okText = (!q) || text.indexOf(q) !== -1;
+      var show = okTag && okText;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    empty.hidden = shown !== 0;
+    if(q || activeTag !== '全部'){
+      hint.textContent = '当前条件共匹配 ' + shown + ' 条海角今日社区热点。';
+    } else {
+      hint.textContent = '';
+    }
+  }
+  input.addEventListener('input', filter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      filter();
+    });
+  });
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? (base + 1) : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为这条热点点赞' : '已取消点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item button'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动选择地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动选择地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  window.addEventListener('scroll', function(){
+    syncNav();
+    if(window.scrollY > 400) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+
+  syncNav();
+  filter();
+})();
+</script>
+</body>
+</html>
